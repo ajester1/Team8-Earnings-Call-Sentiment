@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific rules (BMGT347 Team 8) ---
+# raw downloads are re-created by run_all.py; transcripts are third-party text
+data/raw/*
+!data/raw/.gitkeep
+data/processed/sections.parquet
+data/processed/finbert_cache.parquet
+data/processed/llm_cache.jsonl
+# synthetic test data and demo outputs
+data/demo_raw/
+data/demo_processed/
+outputs/demo/
+.DS_Store

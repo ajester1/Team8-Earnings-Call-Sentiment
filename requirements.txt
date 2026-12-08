@@ -1,0 +1,22 @@
+# core analysis
+pandas>=2.1
+numpy>=1.26
+pyarrow>=14
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8
+# data collection
+yfinance>=0.2.40
+requests>=2.31
+datasets>=2.18
+# sentiment
+pysentiment2>=0.1.1        # bundles the Loughran-McDonald word lists
+torch>=2.1                 # CPU build is fine
+transformers>=4.38         # FinBERT
+# dashboard + tests
+streamlit>=1.32
+plotly>=5.18
+pytest>=8
+# optional LLM scoring (only if you have an API key):
+# openai>=1.30
+# anthropic>=0.30
