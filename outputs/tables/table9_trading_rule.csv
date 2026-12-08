@@ -1,0 +1,7 @@
+strategy,trades,avg return/trade %,t-stat,hit rate %,share long %
+M1 Financial only,243,0.349,0.889,55.144,44.856
+M2 + LM dictionary,243,-0.153,-0.389,51.44,45.267
+M3 + AI (FinBERT/LLM),243,0.344,0.874,52.675,41.564
+M4 + LM + AI,243,0.11,0.28,51.852,38.272
+Tone rule,243,0.03,0.075,48.56,47.325
+Always long,243,-0.633,-1.613,46.914,100.0

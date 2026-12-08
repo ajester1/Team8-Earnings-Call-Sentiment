@@ -1,0 +1,21 @@
+target,model,N test,OOS R2 %,RMSE %,Hit rate %,CW stat vs M1,CW p-value
+car_0_1,Hist. mean,243,0.0,5.482,,,
+car_0_1,M1 Financial only,243,-3.884,5.588,49.383,,
+car_0_1,M2 + LM dictionary,243,-7.071,5.673,46.502,-0.758,0.776
+car_0_1,M3 + AI (FinBERT/LLM),243,-4.991,5.617,50.617,1.185,0.118
+car_0_1,M4 + LM + AI,243,-8.169,5.702,51.029,0.151,0.44
+car_0_4,Hist. mean,243,0.0,6.31,,,
+car_0_4,M1 Financial only,243,-4.025,6.435,46.502,,
+car_0_4,M2 + LM dictionary,243,-6.194,6.502,41.975,-0.086,0.534
+car_0_4,M3 + AI (FinBERT/LLM),243,-4.222,6.441,48.56,1.116,0.132
+car_0_4,M4 + LM + AI,243,-6.02,6.497,46.091,0.588,0.278
+car_2_21,Hist. mean,243,0.0,6.117,,,
+car_2_21,M1 Financial only,243,-0.647,6.137,55.144,,
+car_2_21,M2 + LM dictionary,243,-2.552,6.195,51.44,-0.408,0.658
+car_2_21,M3 + AI (FinBERT/LLM),243,-1.323,6.158,52.675,0.509,0.305
+car_2_21,M4 + LM + AI,243,-3.552,6.225,51.852,0.657,0.256
+vol_change,Hist. mean,243,0.0,32.817,,,
+vol_change,M1 Financial only,243,-32.837,37.824,52.675,,
+vol_change,M2 + LM dictionary,243,-42.444,39.167,53.909,-0.571,0.716
+vol_change,M3 + AI (FinBERT/LLM),243,-34.28,38.028,50.617,-2.53,0.994
+vol_change,M4 + LM + AI,243,-45.634,39.604,51.029,-0.585,0.721
