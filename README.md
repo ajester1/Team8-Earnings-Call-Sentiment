@@ -60,9 +60,9 @@ LLM columns are added to model M3 automatically. Without a key, the step is skip
 ## Final report and presentation
 | Deliverable | File |
 |---|---|
-| Presentation slides (Dec 8/10) | `final_report/presentation.pptx` and `final_report/presentation.pdf` |
-| Written report (due Dec 21) | `final_report/report.docx` and `final_report/report.pdf` |
-| AI Workflow Appendix | `documentation/ai_workflow.md` (screenshots in `documentation/screenshots/`) |
+| Presentation slides (Dec 8/10) | [Final Presentation](final_report/Can%20AI%20Predict%20Stock%20Performance%20Through%20Earnings-Call%20Sentiment.pptx%20%283%29.pptx) |
+| Written report (due Dec 21) | [Final Written Report](final_report/BMGT347%20-%20Final%20Report%20%281%29.pdf) |
+| AI Workflow Appendix | [AI Workflow](documentation/ai_workflow.md) ([Screenshots](documentation/screenshots/)) |
 
 ## Headline results
 - **Tone is priced at once.** The most positive third of calls by FinBERT prepared-remarks tone beats the least positive third by **+1.72%** over days 0 to +1 (t = 2.97). All four tone measures show a 1.25-2.24% gap over days 0-1 and 0-4.
