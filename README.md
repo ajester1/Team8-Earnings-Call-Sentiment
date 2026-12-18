@@ -61,7 +61,7 @@ LLM columns are added to model M3 automatically. Without a key, the step is skip
 | Deliverable | File |
 |---|---|
 | Presentation slides (Dec 8/10) | [Final Presentation](final_report/Can%20AI%20Predict%20Stock%20Performance%20Through%20Earnings-Call%20Sentiment.pptx%20%283%29.pptx) |
-| Written report (due Dec 21) | [Final Written Report](final_report/BMGT347%20-%20Final%20Report%20%281%29.pdf) |
+| Written report (due Dec 21) | [Final Written Report](final_report/BMGT347%20-%20Final%20Report%20%20%281%29.pdf) |
 | AI Workflow Appendix | [AI Workflow](documentation/ai_workflow.md) ([Screenshots](documentation/screenshots/)) |
 
 ## Headline results
